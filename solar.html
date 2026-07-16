@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Energy Systems | CENTRA Solutions</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <i class="fas fa-fan"></i> CENT<span>RA</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="cooling.html">Cooling & HVAC</a>
+                <a href="solar.html" class="active">Solar Energy</a>
+                <a href="projects-contact.html">Projects & Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <!-- Items injected by JS -->
+            <div class="empty-cart-msg">Your cart is empty</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalAmount">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary checkout-btn">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header" style="background: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.9)), url('https://images.unsplash.com/photo-1509391366360-1e97d5259d52?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+        <div class="container">
+            <h1 class="fade-in">Solar Energy Systems</h1>
+            <p class="fade-in" style="transition-delay: 0.2s;">Harness the power of the sun with our premium tier-1 solar panels, intelligent inverters, and high-capacity battery storage solutions.</p>
+        </div>
+    </header>
+
+    <!-- Main Products Section -->
+    <section class="products pt-5 pb-5">
+        <div class="container">
+            
+            <div class="category-tabs fade-in">
+                <button class="tab-btn active" data-filter="all">All Products</button>
+                <button class="tab-btn" data-filter="Panels">Solar Panels</button>
+                <button class="tab-btn" data-filter="Inverters">Solar Inverters</button>
+                <button class="tab-btn" data-filter="Batteries">Solar Batteries</button>
+                <button class="tab-btn" data-filter="Systems">Complete Systems</button>
+            </div>
+
+            <div class="products-grid">
+                
+                <!-- Solar Panel 1 -->
+                <div class="product-card fade-in" data-category="Panels" data-id="solar-001">
+                    <div class="product-badge">Top Seller</div>
+                    <div class="product-img-wrapper">
+                        <img src="assets/images/jinko_panel.png" alt="Solar Panel 550W" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Jinko • Panel</div>
+                        <h3 class="product-title">Jinko Tiger Pro 550W Panel</h3>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-sun"></i> Monocrystalline PERC</li>
+                            <li><i class="fas fa-percentage"></i> 21.4% Efficiency Rating</li>
+                            <li><i class="fas fa-shield-alt"></i> 25 Year Warranty</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="product-price">$185.00</div>
+                            <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solar Panel 2 -->
+                <div class="product-card fade-in" data-category="Panels" data-id="solar-002">
+                    <div class="product-img-wrapper">
+                        <img src="assets/images/canadian_panel.png" alt="Canadian Solar Panel" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Canadian Solar • Panel</div>
+                        <h3 class="product-title">HiKu6 Mono PERC 545W</h3>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-sun"></i> Bifacial Technology</li>
+                            <li><i class="fas fa-temperature-low"></i> Lower power degradation</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="product-price">$195.00</div>
+                            <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inverter 1 -->
+                <div class="product-card fade-in" data-category="Inverters" data-id="inv-001">
+                    <div class="product-img-wrapper">
+                        <img src="assets/images/huawei_inverter.png" alt="Huawei Solar Inverter" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Huawei • Inverter</div>
+                        <h3 class="product-title">SUN2000-10KTL-M1 10kW</h3>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-charging-station"></i> 3-Phase Grid-tied</li>
+                            <li><i class="fas fa-wifi"></i> Smart Monitoring enabled</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="product-price">$1,450.00</div>
+                            <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inverter 2 -->
+                <div class="product-card fade-in" data-category="Inverters" data-id="inv-002">
+                    <div class="product-img-wrapper">
+                        <img src="assets/images/growatt_inverter.png" alt="Growatt Hybrid Inverter" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Growatt • Inverter</div>
+                        <h3 class="product-title">SPH 5000TL BL-UP Hybrid</h3>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-sync-alt"></i> Hybrid / Off-Grid Capable</li>
+                            <li><i class="fas fa-plug"></i> EPS Output 5kW</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="product-price">$1,120.00</div>
+                            <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Battery 1 -->
+                <div class="product-card fade-in" data-category="Batteries" data-id="bat-001">
+                    <div class="product-img-wrapper">
+                        <img src="assets/images/tesla_powerwall.png" alt="Tesla Powerwall" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Tesla • Energy Storage</div>
+                        <h3 class="product-title">Powerwall 2 System</h3>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-battery-full"></i> 13.5 kWh Usable Capacity</li>
+                            <li><i class="fas fa-layer-group"></i> Scalable up to 10 units</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="product-price">$10,500.00</div>
+                            <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Complete System 1 -->
+                <div class="product-card fade-in" data-category="Systems" data-id="sys-001">
+                    <div class="product-badge">Best Value</div>
+                    <div class="product-img-wrapper">
+                        <img src="assets/images/hybrid_system.png" alt="5kW Hybrid Solar System" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">CENTRA • Complete Kit</div>
+                        <h3 class="product-title">5kW Hybrid Off-Grid System</h3>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-boxes"></i> 10x 500W Panels & Inverter</li>
+                            <li><i class="fas fa-battery-three-quarters"></i> 5kWh Lithium Battery</li>
+                            <li><i class="fas fa-tools"></i> Mounting & Cables Included</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="product-price">$4,800.00</div>
+                            <button class="btn btn-outline add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-brand">
+                        <i class="fas fa-fan"></i> CENT<span>RA</span>
+                    </div>
+                    <p>Pioneering advanced climate control and renewable energy solutions. Engineered for reliability, performance, and a sustainable future.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="projects-contact.html">Our Projects</a></li>
+                        <li><a href="projects-contact.html">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="cooling.html">AC Systems</a></li>
+                        <li><a href="cooling.html">Refrigeration</a></li>
+                        <li><a href="solar.html">Solar Panels</a></li>
+                        <li><a href="solar.html">Inverters & Batteries</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>100 Innovation Drive, Tech Park, TX 75001</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+1 (800) 555-CENTRA</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@centra-engineering.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 CENTRA Engineering Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
